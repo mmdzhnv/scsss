@@ -1,0 +1,96 @@
+.hero {
+    background-image: url("../../images/Backround.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    margin-top: 10px;
+}
+
+.inform {
+    width: 493px;
+    padding: 117px 0px 116px 85px
+}
+
+.title {
+    font-family: Fraunces;
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 72px;
+    color: $header-title;
+}
+
+.text {
+    font-family: Barlow;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: $header-title;
+    opacity: 80%;
+    padding-top: 32px;
+    padding-bottom: 56px;
+}
+
+.btn {
+    font-family: Fraunces;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 25px;
+    padding: $padding;
+    color: $header-title;
+    background-color: $card-color;
+    border: 2px solid $card-color;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.btn:hover {
+    border: 2px solid $btn-color;
+    background-color: $btn-color;
+}
+
+@media (max-width:768px) {
+    .hero {
+        background-image: url(../../images/tablet-bg.jpg);
+        border-radius: 12px;
+    }
+    .inform {
+        width: 398px;
+        padding: 104px 0px 104px 58px;
+    }
+    .title {
+        font-size: 48px;
+        line-height: 48px;
+    }
+    .text {
+        font-size: 15px;
+        line-height: 25px;
+        padding-top: 24px;
+        padding-bottom: 40px;
+    }
+}
+
+@media (max-width:540px) {
+    .hero {
+        background-image: url("../../images/mobile.jpg");
+        height: 500px;
+        background-position: 0px 0px;
+        text-align: center;
+    }
+    .inform {
+        width: 279px;
+        padding: 100px 24px 0px 24px;
+        margin: 0 auto;
+    }
+    .title {
+        font-size: 40px;
+        line-height: 40px;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .text {
+        width: 100%;
+        margin: 0 auto;
+    }
+}

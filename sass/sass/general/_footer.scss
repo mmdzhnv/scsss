@@ -1,0 +1,50 @@
+footer {
+    background-color: #2C343E;
+}
+
+.footer {
+    @include main-flex;
+    padding: 47px 0px;
+    @include tablet {
+        flex-wrap: wrap;
+        row-gap: 33px;
+        justify-content: center;
+    }
+    &__icons {
+        display: flex;
+        align-items: center;
+        column-gap: 24px;
+        &__svg {
+            font-size: 25px;
+            cursor: pointer;
+            transform: 0.5s;
+            color: white;
+        }
+        &__svg:hover {
+            color: orange;
+        }
+    }
+    &__menu {
+        display: flex;
+        align-items: center;
+        column-gap: 34px;
+        text-align: center;
+        gap: 30px;
+        margin: 0 auto;
+        @include tablet {
+            width: 100%;
+            flex-direction: column;
+        }
+    }
+    &__menu li a {
+        @include mobile {
+            font-size: 12px;
+        }
+    }
+}
+
+#footer-link:hover {
+    color: white;
+}
+
+

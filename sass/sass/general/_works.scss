@@ -1,0 +1,127 @@
+.works {
+    margin-top: 400px;
+    color: $nav-hover-color;
+    margin-bottom: 200px;
+    @include tablet {
+        margin-top: 600px;
+    }
+    @include mobile {
+        margin-top: 1000px;
+    }
+    &__title {
+        
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        color: $nav-color;
+        @include mobile {
+            text-align: center;
+        }
+    }
+    &__line {
+        max-width: 760px;
+        width: 100%;
+        height: 2px;
+        background-color: $line-color;
+        position: relative;
+        margin-top: 80px;
+        @include mobile {
+            display: none;
+        }
+    }
+    &__line::before {
+        content: '';
+        display: inline-block;
+        width: 31px;
+        height: 31px;
+        background-color: $header-title;
+        border: 2px solid $card-color;
+        border-radius: 50%;
+        position: absolute;
+        top: -14px;
+        left: -14px
+    }
+    &__line::after {
+        content: '';
+        display: inline-block;
+        width: 31px;
+        height: 31px;
+        background-color: $header-title;
+        border: 2px solid $card-color;
+        border-radius: 50%;
+        position: absolute;
+        top: -14px;
+        right: -14px
+    }
+    &__circle {
+        display: inline-block;
+        width: 34px;
+        height: 34px;
+        background-color: $header-title;
+        border: 2px solid $card-color;
+        border-radius: 50%;
+        position: absolute;
+        top: -14px;
+        left: 45%;
+    }
+    &__box {
+        max-width: 285px;
+        width: 100%;
+        @include mobile {
+            text-align: center;
+            max-width: 223px;
+            width: 100%;
+        }
+        &__span {
+            
+            font-weight: 900;
+            font-size: 72px;
+            line-height: 72px;
+            color: $line-color
+        }
+        &__title {
+           
+            font-weight: 900;
+            font-size: 32px;
+            line-height: 36px;
+            color: $nav-hover-color;
+            padding-top: 38px;
+        }
+        &__text {
+          
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 26px;
+            color: $nav-hover-color;
+            padding-top: 42px;
+        }
+    }
+    &__card {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        column-gap: 95px;
+        margin-top: 82px;
+        row-gap: 24px;
+        @include tablet {
+            flex-wrap: wrap;
+            row-gap: 24px;
+            column-gap: 10px;
+        }
+        @include mobile {
+            justify-content: center;
+        }
+    }
+    &__btn {
+        margin-top: 64px;
+        @include mobile {
+            max-width: 217px;
+            width: 100%;
+            display: flex;
+            margin: 0 auto;
+            margin-top: 79px;
+        }
+    }
+    
+}
+    
